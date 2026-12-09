@@ -25,7 +25,6 @@ The system is deliberately small and fully inspectable: **MediaPipe** finds 21 h
 10. [Known Limitations](#known-limitations)
 11. [Use Cases](#use-cases)
 12. [Contributing](#contributing)
-13. [License](#license)
 
 ---
 
@@ -234,11 +233,6 @@ Issues and pull requests are welcome. Ideas that fit the project well:
 
 ---
 
-## License
-
-Add your chosen license here (for example MIT) and include a `LICENSE` file in the repository.
-
----
 
 ## Acknowledgements
 
