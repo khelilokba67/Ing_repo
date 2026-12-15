@@ -239,6 +239,3 @@ Issues and pull requests are welcome. Ideas that fit the project well:
 - [MediaPipe Hands](https://developers.google.com/mediapipe) for hand landmark detection.
 - [scikit-learn](https://scikit-learn.org/) and [OpenCV](https://opencv.org/).
 
-## Contributors
-
-- Mohaned-m
